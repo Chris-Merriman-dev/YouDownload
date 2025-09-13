@@ -1,0 +1,7 @@
+numpy==2.3.3
+opencv_python==4.11.0.86
+opencv_python_headless==4.11.0.86
+Pillow==11.3.0
+python_vlc==3.0.21203
+pytubefix==9.5.0
+Requests==2.32.5
